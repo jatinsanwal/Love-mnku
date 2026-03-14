@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hey Cutiepie 💗</title>
+
+<style>
+
+body{
+background:linear-gradient(180deg,#2b0018,#4b002a);
+font-family:Arial;
+text-align:center;
+color:white;
+padding-top:60px;
+}
+
+h1{
+color:#ff5fa2;
+font-size:40px;
+}
+
+button{
+background:#ff5fa2;
+border:none;
+padding:15px 25px;
+color:white;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+}
+
+.box{
+background:#3b001f;
+margin:20px auto;
+padding:15px;
+width:80%;
+border-radius:15px;
+display:none;
+}
+
+.progress{
+width:80%;
+height:20px;
+background:#444;
+margin:auto;
+border-radius:20px;
+overflow:hidden;
+}
+
+.bar{
+height:100%;
+width:0%;
+background:#ff5fa2;
+transition:2s;
+}
+
+.note{
+background:#ffc1d9;
+color:black;
+padding:20px;
+border-radius:20px;
+margin-top:30px;
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Hey Cutiepie 💗</h1>
+<p>Do you even know how cute you are?</p>
+
+<button onclick="start()">Start</button>
+
+<br><br>
+
+<div class="progress">
+<div class="bar" id="bar"></div>
+</div>
+
+<h2 id="percent"></h2>
+
+<div class="box" id="b1">I'm sorry if I annoyed you even a little 😔</div>
+<div class="box" id="b2">I'm really really sorry if I disturbed you 😭</div>
+<div class="box" id="b3">You are the most precious person in my life ❤️</div>
+
+<button onclick="showNote()" style="margin-top:20px;">Open Note 💌</button>
+
+<div class="note" id="note">
+<h2>A little note for you</h2>
+<p>
+I am really sorry my love.  
+If I ever hurt you or upset you even a little.  
+You mean the world to me ❤️
+</p>
+</div>
+
+<script>
+
+function start(){
+
+let bar=document.getElementById("bar")
+let percent=document.getElementById("percent")
+
+bar.style.width="100%"
+percent.innerText="Measuring your cuteness... 120% 😍"
+
+setTimeout(()=>{
+document.getElementById("b1").style.display="block"
+document.getElementById("b2").style.display="block"
+document.getElementById("b3").style.display="block"
+},2000)
+
+}
+
+function showNote(){
+document.getElementById("note").style.display="block"
+}
+
+</script>
+
+</body>
+</html>
